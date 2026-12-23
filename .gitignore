@@ -1,0 +1,8 @@
+# Keep private LinkedIn export (contains mobile number) out of GitHub
+Profile.pdf
+*.pdf
+
+# Ignore OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
